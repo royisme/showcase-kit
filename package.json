@@ -1,0 +1,20 @@
+{
+  "name": "showcase-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo:run": "node scripts/run-demo.mjs",
+    "demo:ui": "node scripts/record-ui.mjs",
+    "demo:terminal": "node scripts/record-terminal.mjs",
+    "demo:compose": "node scripts/compose-video.mjs",
+    "demo:gif": "node scripts/to-gif.mjs",
+    "check": "node scripts/check-env.mjs",
+    "validate:scenarios": "node scripts/validate-scenarios.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1",
+    "zod": "^4.1.12"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+artifacts/
+.works/
+.DS_Store

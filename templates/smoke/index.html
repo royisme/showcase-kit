@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Showcase Kit Smoke</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto;
+        background: #0b1220;
+        color: #e2e8f0;
+        display: grid;
+        place-items: center;
+        height: 100vh;
+      }
+      .card {
+        width: min(92vw, 720px);
+        background: #111a2c;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 20px;
+      }
+      h1 {
+        margin: 0 0 12px;
+      }
+      button {
+        min-height: 44px;
+        border: 0;
+        border-radius: 10px;
+        padding: 0 14px;
+        cursor: pointer;
+        background: #22c55e;
+        color: #06240f;
+        font-weight: 700;
+      }
+      p {
+        color: #94a3b8;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1 id="title">Showcase Kit Smoke Page</h1>
+      <p>Button clicks update the counter and prove scripted UI recording works.</p>
+      <button id="counter-btn" type="button">Clicked <span id="count">0</span> times</button>
+    </main>
+    <script>
+      const button = document.getElementById('counter-btn')
+      const count = document.getElementById('count')
+      let value = 0
+      button.addEventListener('click', () => {
+        value += 1
+        count.textContent = String(value)
+      })
+    </script>
+  </body>
+</html>

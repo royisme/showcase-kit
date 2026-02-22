@@ -1,0 +1,96 @@
+{
+  "name": "GlideKit Todo Demo (UI only)",
+  "outputDir": "artifacts/glidekit-todo-ui-only",
+  "terminal": {
+    "enabled": false,
+    "commands": []
+  },
+  "ui": {
+    "enabled": true,
+    "cwd": "../glidekit",
+    "url": "http://localhost:1420",
+    "outputFile": "ui.webm",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "recordVideo": {
+      "width": 1440,
+      "height": 900
+    },
+    "startup": {
+      "enabled": false,
+      "command": "/opt/homebrew/bin/pnpm",
+      "readyUrl": "http://localhost:1420",
+      "timeoutMs": 90000,
+      "args": [
+        "--filter",
+        "@glidekit/desktop",
+        "dev",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "1420"
+      ]
+    },
+    "actions": [
+      {
+        "type": "wait",
+        "ms": 1000
+      },
+      {
+        "type": "fill",
+        "selector": "#todo-input",
+        "text": "Plan launch post"
+      },
+      {
+        "type": "click",
+        "selector": "button.primaryBtn"
+      },
+      {
+        "type": "fill",
+        "selector": "#todo-input",
+        "text": "Record product demo"
+      },
+      {
+        "type": "click",
+        "selector": "button.primaryBtn"
+      },
+      {
+        "type": "click",
+        "selector": "ul.list li:nth-child(1) input[type='checkbox']"
+      },
+      {
+        "type": "click",
+        "selector": ".chip:nth-child(3)"
+      },
+      {
+        "type": "wait",
+        "ms": 900
+      },
+      {
+        "type": "click",
+        "selector": ".chip:nth-child(1)"
+      },
+      {
+        "type": "wait",
+        "ms": 600
+      }
+    ]
+  },
+  "compose": {
+    "enabled": true,
+    "outputFile": "demo.mp4",
+    "layout": "side-by-side",
+    "width": 1920,
+    "height": 1080,
+    "background": "#0b1220"
+  },
+  "gif": {
+    "enabled": true,
+    "inputFile": "demo.mp4",
+    "outputFile": "demo.gif",
+    "fps": 12,
+    "width": 1280
+  }
+}
